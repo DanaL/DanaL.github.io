@@ -5,11 +5,59 @@
     <id>https://danarama.ca</id>
     <link href="https://danarama.ca" rel="self"/>
     <link href="https://danarama.ca"/>
-    <updated>2026-10-28T20:23:13Z</updated>
+    <updated>2026-11-27T13:45:02Z</updated>
     <author>
         <name>Dana</name>
         <email>ywg.dana+rss@gmail.com</email>
     </author>
+
+
+ <entry>
+    <title>Wizardry v Bard&#39;s Tale</title>
+    <link href="https://danarama.ca/posts/2026/post16/"/>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <id>https://danarama.ca/posts/2026/post16/</id>
+    <summary>On 80s dungeon crawls</summary>
+    <content xml:lang="en" type="html">&lt;p&gt;I&#39;ve been making solid progress on my &lt;a href=&quot;https://www.danarama.ca/posts/2026/post15/&quot;&gt;Bard&#39;s Tale Knockoff&lt;/a&gt;, which I&#39;ve decided will be called
+&lt;strong&gt;Some Other Tale&lt;/strong&gt;. Most of the basic systems are in place and the very early game is quite playable, and I think captures the feel of the hardscrabble initial stage of Bard&#39;s Tale where you were just trying to keep your guys alive long enough to reach level two. I&#39;m currently
+working on the random dungeon generation and once that&#39;s done, all that&#39;s left is content and polish.&lt;/p&gt;
+&lt;p&gt;I have strayed a bit from Bard&#39;s Tale. Instead of separate classes, I&#39;ve made Paladin and Hunter subclasses of Warrior and Rogue that you may choose to switch to at level 3. I&#39;ve also added an Archer subclass for Warriors and a Trickster one for Rogue. The Trickster is similar to the 5e&#39;s Arcane Trickster subclass, in that they learn a little magic in addition to their Rogue skills. I&#39;ve added a few other little tweaks and I can see myself straying further still from pure Bard&#39;s Tale, but first I mainly want to get the full game complete. Ie., a full game from rolling up new characters to defeating the bad guy.&lt;/p&gt;
+&lt;p&gt;I&#39;ve done a bunch of reading about Bard&#39;s Tale looking for details about what monsters showed up in which dungeons, what treasure was dropped.
+In the past I&#39;ve enjoyed &lt;a href=&quot;https://crpgaddict.blogspot.com/2021/08/revisiting-bards-tale-1985.html&quot;&gt;CRPG Addict&#39;s&lt;/a&gt; posts about it (and other vintage CRPGs) and this time I caught his link to another blog, Data Driven Gamer, and his &lt;a href=&quot;https://datadrivengamer.blogspot.com/2025/07/the-bards-tale-won.html&quot;&gt;posts about Bard&#39;s Tale&lt;/a&gt;. DDG concludes that Bard&#39;s Tale is a shinier, prettier Wizardry-like, but that it was much shallower. Less tactical depth, bigger but emptier dungeon maps.&lt;/p&gt;
+&lt;h3 id=&quot;wizardry&quot; tabindex=&quot;-1&quot;&gt;Wizardry&lt;/h3&gt;
+&lt;p&gt;I never played any of the Wizardry games — I was aware of Wizardry but I think the C64 port came much later? (Apparently 1987, two years after Bard&#39;s Tale 1) But I knew Bard&#39;s Tale was a continuation of that style of game. A Wizardrylike, I imagine we&#39;d call it nowadays. That got me thinking I should play the original&lt;sup id=&quot;ref1&quot;&gt;&lt;a href=&quot;#note1&quot; class=&quot;text-blue-600 no-underline&quot;&gt;1&lt;/a&gt;&lt;/sup&gt; as research for Some Other Tale. The criticisms of Bard&#39;s Tale did ring true: Bard&#39;s Tale&#39;s dungeons have a lot of empty space, seemingly randomly placed traps, and in combat your best move is pretty much always  &amp;quot;Cast the most powerful damage spell you have access to while keeping an eye on my spell points&amp;quot; and/or developing a eye for when a fight was too dangerous or not worth your time and fleeing from it. And that&#39;s it. Your fighters were meat shields by mid-game and none of the monsters seemed to have weaknesses or vulnerabilities.&lt;/p&gt;
+&lt;figure class=&quot;float-right w-1/2 max-w-[300px] ml-4 mb-2&quot;&gt;
+&lt;img src=&quot;/images/wizardry1apple2e.png&quot; alt=&quot;Screen shot of a wireframe 1st person dungeon&quot;&gt;
+&lt;figcaption class=&quot;text-sm text-center italic mt-1&quot;&gt;This is how Wizardry 1 looked on the Apple 2e&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;So, this weekend I fired up the Wizardry 1 remake that was released a couple of years ago. I&#39;m playing the Switch 2 version but it&#39;s also available on Steam. I gather it&#39;s kept pretty close to the original gameplay and mainly updated the user interface and graphics. (The original had basic wireframe dungeons and a fairly primitive monster art) It fixes a few regrettable design decisions such as character ageing and on a level-up, a character having a stat randomly go up or down. In the remake you get ability points you can distribute. Bard&#39;s Tale also gave you a random stat boost, but your status would never go down at least. Even before trying Wizardry, I&#39;d added getting to pick your stat boosts in my game, in part so you could hopefully meet the requirements to choose a specialty class for a character.&lt;/p&gt;
+&lt;h3 id=&quot;takeaways&quot; tabindex=&quot;-1&quot;&gt;Takeaways&lt;/h3&gt;
+&lt;p&gt;A few notes so far.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt; Maps Wizardry are slightly smaller but also don&#39;t always fill up the entire grid.&lt;/li&gt;
+&lt;li&gt; There are most &#39;puzzles&#39; &amp;mdash; mostly fetching keys (so far, I&#39;ve only begun exploring floor 3 of apparently 10) and the like. But I enjoy having small goals to do each level.&lt;/li&gt;
+&lt;li&gt; I feel that Wizardry has far less frequent random encounters than Bard&#39;s Tale and you get more XP per battle.&lt;/li&gt;
+&lt;li&gt; I&#39;m not far enough into the game to the point where mages outstrip fighters so I&#39;m not sure how much better Wizardry is in this regard. 
+I&#39;d be curious to try Wizardry 2 and 3 since they were more like expansion packs for the first game. You were expected to be bring a party that
+had completed Wizardry 1 into 2 and 3. I&#39;d love to see if/how they keep fighters useful.&lt;/li&gt;
+&lt;li&gt; Being able to change a character&#39;s class seems neat, but it&#39;s also very punishing. Your stats reset to the minimum and you don&#39;t even get to keep your starting ability points, let alone the ones you levelled up. I haven&#39;t experimented enough to see if it&#39;s actually useful, but so far
+it seems to make the PC useless for at last several levels. But there are some classes you cannot qualify for on a new character.
+&lt;/ul&gt;
+&lt;br/&gt;
+Overall, Wizardry feels like a tighter game than Bard&#39;s Tale. I&#39;ll try to finish it over the next week or two to see that impression holds in later phases. My plan was to have a 12 level dungeon for Some Other Game so it should be around the same scope. I&#39;m tempted to try smaller levels as well; I might try Wizardry&#39;s 20x20 or even Might &amp; Magic&#39;s 16x16 instead of Bard&#39;s Tales 22x22. I&#39;m also wondering about a map generator that makes levels that don&#39;t fill every square on the grid, more like a traditional roguelike dungeon.
+&lt;br/&gt;
+Bard&#39;s Tale is a far more grindy game, at least so far. The game loop in Wizardry is still short expeditions into the dungeon to fight some monsters and level up or perhaps to map a section of a level you haven&#39;t completed yet. But in BT, random encounters are constant and despite being turn-based, if you are idle at
+the keyboard, random encounters still happen on a timer. I have a pretty high tolerance or grinding in the early game, when you&#39;re just trying to developer your
+party a bit, but it gets annoying toward the end when you are just trying to finish dungeon levels and get to a specific goal. I am going to experiment with fewer
+random encounters in the early game and have fewer later on, but more fixed, weightier fights later on and see if that helps cut the grinding.
+&lt;p&gt;Now that dungeon gen is mostly done, I want fill out the content for the deeper levels of the dungeon so I can start testing all that stuff. Still hoping for an early December release but the holiday season starts to get pretty busy, pretty quickly... The danger with this thing is that as I play and code it, I&#39;m starting to develop Ideas and Ambitions.&lt;/p&gt;
+&lt;hr class=&quot;pb-2&quot;/&gt;
+&lt;ol class=&quot;text-sm&quot;&gt;
+  &lt;li id=&quot;note1&quot;&gt;&lt;sup&gt;1&lt;/sup&gt;Well, not quite original! Wizardry was heavily informed by early D&amp;D games on PLATO systems, especially &lt;a href=&quot;https://en.wikipedia.org/wiki/Oubliette_(video_game)&quot;&gt;Oubliette&lt;/a&gt;. To the point where it&#39;s been called plaigarism. I don&#39;t know the details of its history, but the Data Driven Gamer at least is kinder to Wizardry on the matter.&lt;a href=&quot;#ref1&quot;&gt;↩&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+</entry>
+
 
 
  <entry>
